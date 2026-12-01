@@ -1,296 +1,429 @@
 <!DOCTYPE html>
 <html lang="es">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Iso 25000 e ISO 33000</title>
-        <link rel="styleheet" href="styles/style.css">
-    </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calidad del Software</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
 
-    <body>
+<body>
 
-        <header><div class="wrap">
-            <a class="logo" href="#inicio">ISO<spam>|25000</spam></a>
-            <nav><a href="#inicio">Inicio</a>
+    <header class="navbar">
+        <div class="contenedor nav-grid">
+            <a href="#inicio" class="logo">
+                <img src="assets/images/Logo.png">
+            </a>
+
+            <nav class="menu">
+                 <a href="#inicio">Inicio</a>
                  <a href="#normas">Normas</a>
-                 <a href="#modelos">Modelos</a>
-                 <a href="#proceso">Proceso</a>
-                 <a href="#contacto">Contacto</a></nav>
-        </div></header>
+                 <a href="#beneficios">Beneficios</a>
+                 <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
 
-        <div class="hero" id="inicio">
-            <div class="wrap">
-                <div>
-                    <h1><b>ISO</b> 25000</h1>
+    <section class="portada" id="inicio">
+        <div class="fondo-portada"></div>
+
+        <div class="contenedor portada-grid">
+
+            <div class="portada-texto">
+                <h1><b>ISO</b> 25000</h1>
                     <h2>E ISO 33000: CALIDAD DE SOFTWARE Y DE PROCESO</h2>
 
-                    <div class="line"></div>
-                    <p>Criterios internaciones para definir, medir y evaluar la calidad de los productos de software y de los procesos que los crean.</p>
-                    <a class="btn out" href="#normas">Conocer mas</a>
-                    </div>
+                <div class="linea-blanca"></div>
 
-                    <div class="card">
-                        <h3>Solicita <em>mas</em>información</h3>
-                        <form onsubmit="return false">
-                            <input type="text" placeholder="Nombre" aria-label="Nombre">
-                            <input type="email" placeholder="Correo" aria-label="Correo">
-                            <input type="text" placeholder="Tema de interes" aria-label="Tema">
-                        </form>
-                        <button class="btn" type="button">Comenzar</button>
-                    </div>
-                </div>
+                <p>
+                    Criterios internaciones para definir,
+                    medir y evaluar la calidad de los productos de 
+                    software y de los procesos que los crean.
+                </p>
+
+                <a href="#normas" class="boton boton-transparente">
+                    Conocer más
+                </a>
             </div>
 
-            <div class="social">
-                <div class="wrap">
-                    <div><b>Fuentes de consulta</b>
-                    <p>ISO . IEC . Documentación ISO/IEC 25000 . Normas 25010, 25012, 25019 y 24040</p></div>
+            <form class="formulario-portada">
+                <div class="formulario-titulo">
+                    <h3>CONOCE MÁS SOBRE <span>FUENTES</span></h3>
                 </div>
 
-                <div class="icons"><span>ISO</span><span>IEC</span><span>SQuaRE</span></div>
-            </div>
+                <div class="formulario-cuerpo">
+                    <input type="text" placeholder="Nombre" required>
+                    <input type="email" placeholder="Correo electrónico" required>
+                    <input type="text" placeholder="Tema de interés">
+                </div>
+
+                <button type="submit" class="boton-formulario">
+                    Enviar 
+                </button>
+            </form>
+
         </div>
+    </section>
 
-        <section class="gray" id="normas">
-            <div class="wrap tabs">
-                <ul>
-                    <li><button class="on" data-t="0">TAB 1</button></li>
-                    <li><button data-t="1">TAB 2</button></li>
-                    <li><button data-t="2">TAB 3</button></li>
-                </ul>
+    <section class="redes">
+        <div class="contenedor redes-grid">
 
-                <div>
-                    <div class="pane on">
-                        <h3>¿Qué es la norma ISO/IEC 25000?</h3>
-                        <div class="line"></div>
-                        <p>Familia de normas internacionales, tambien llamada SQuaRE (System and Software Quality Requirements and Evaluation),
-                            que establece criterios para definir, medir y evaluar la calidad del software: funciones, rendimiento,
-                            seguridad, facilidad de uso y mantenimiento.</p>
-                        <a class="btn" href="#modelos">Ver modelos </a>
-                    </div>
-
-                    <div class="pane">
-                        <h3>Origen e historia</h3>
-                        <div class="line"></div>
-                        <p>Fue desarrollada por ISO y la IEC como evolución de ISO/IEC 9126 (modelos de calidad) 
-                            e ISO/IEC 14598 (evaluación). Su publicación comenzó en 2005 y sus documentos se actualizan con la tecnología.
-                        </p>
-                        <a class="btn" href="#proceso">Ver proceso</a>
-                    </div>
-                    <div class="pane">
-                        <h3>¿Y la familia ISO/IEC 33000?</h3>
-                        <div class="line"></div>
-                        <p>Complementa a 25000: mientras 25000 evalúa la calidad del producto, la serie 33000 define como evaluar la capacidad y madurez de los procesos de software que lo desarrollan.</p>
-                        <a class="btn" href="#contacto">Consultar</a>
-                    </div>
-                </div>
-
-                <svg class="sky" viewBox="0 0 260 150" fill="#222" aria-hidden="true">
-                    <rect x="10" y="80" width="20" height="50"/>
-                    <rect x="34" y="55" wight="22" height="75"/>
-                    <rect x="10" y="80" width="20" height="50"/>
-                    <rect x="34" y="55" width="22" height="75"/>
-                    <rect x="60" y="30" width="26" height="100"/>
-                    <rect x="90" y="8" width="20" height="122"/>
-                    <rect x="114" y="40" width="30" height="90"/>
-                    <rect x="148" y="65" width="22" height="65"/>
-                    <rect x="174" y="20" width="24" height="110"/>
-                    <rect x="202" y="70" width="22" height="60"/>
-                    <rect x="228" y="90" width="22" height="40"/>
-                    <g opacity=".15">
-                    <rect x="10" y="134" width="20" height="14"/>
-                    <rect x="60" y="134" width="26" height="14"/>
-                    <rect x="90" y="134" width="20" height="14"/>
-                    <rect x="174" y="134" width="24" height="14"/></g>
-                </svg>
-        </div></section>
-
-        <section><div class="wrap split">
-            <div class="pic"><svg viewBox="0 0 400 120" fill="#4d4349" aria-hidden="true"><path d="M0 120V70l40-25 30 20 50-35 40 30 60-40 50 35 40-20 50 30 40-15v90z"/></svg></div>
-            <div>
-                <h2>Objetivos principales</h2><div class="line"></div>
-                <p>Permiten realizar evaluaciones organizadas y mejorar el producto antes y después de su entrega.</p>
-                <div class="item"><i>✓</i><div><b>Definir y medir</b>Las características de un software de calidad según las necesidades de los usuarios.</div></div>
-                <div class="item"><i>✓</i><div><b>Evaluar y mejorar</b>Identificar errores, comparar productos y apoyar decisiones durante el desarrollo.</div></div>
-            </div>
-            </div>
-        </section>
-
-        <section class="gray"><div class="wrap split rev">
-            <div>
-                <h2>Seis divisiones, normas clave</h2><div class="line"></div>
-                <p><b>25001</b> planificación y gestión · <b>25010</b> modelo de calidad del producto · <b>25012</b> calidad de los datos · <b>25023</b> medición · <b>25030</b> requisitos de calidad · <b>25040</b> proceso de evaluación.</p>
-                <p style="margin-top:12px">Se complementan: unas definen la calidad esperada, otras establecen mediciones y otras orientan la evaluación.</p>
-            </div>
-            <div class="pic b">
-                <svg viewBox="0 0 400 140" fill="#2f2a2e" aria-hidden="true">
-                    <rect x="10" y="60" width="30" height="80"/>
-                    <rect x="46" y="30" width="36" height="110"/>
-                    <rect x="90" y="75" width="30" height="65"/>
-                    <rect x="128" y="15" width="40" height="125"/>
-                    <rect x="176" y="50" width="34" height="90"/>
-                    <rect x="218" y="35" width="38" height="105"/>
-                    <rect x="264" y="70" width="30" height="70"/>
-                    <rect x="302" y="25" width="40" height="115"/>
-                    <rect x="350" y="65" width="40" height="75"/>
-                </svg></div>
-            </div>
-        </section>
-        <section class="why">
-            <div class="wrap center">
-                <h2>POR QUÉ IMPORTA</h2><div class="line"></div>
-                <p style="font-size:12px">Revisar solo que las funciones existan no basta: la calidad depende de varios aspectos.</p>
-            <div class="cols3">
-            <div class="col">
-                <i>◎</i>
-                <h3>Producto</h3>
-                <p>ISO/IEC 25010 evalúa el software de forma completa, no solo sus funciones.</p>
+            <div class="redes-texto">
+                <h3>Fuentes de consulta</h3>
+                <p>
+                    ISO . IEC . Documentación ISO/IEC 25000 . Normas 25010, 25012, 25019 y 24040
+                </p>
             </div>
 
-            <div class="col">
-                <i>⌨</i>
-                <h3>Uso real</h3>
-                <p>ISO/IEC 25019 mide los resultados que obtiene la persona en un contexto determinado.</p>
+            <div class="redes-iconos">
+                <img src="assets/images/face.png">
+                <img src="assets/images/tw.png">
+                <img src="assets/images/g+.png">
+                <img src="assets/images/pi.png">
+                <img src="assets/images/insta.png">
+                <img src="assets/images/su.png">
+                <img src="assets/images/rss.png">
             </div>
 
-            <div class="col">
-                <i>⚡</i>
-                <h3>Datos confiables</h3>
-                <p>ISO/IEC 25012 asegura información correcta, completa y disponible.</p>
-            </div>
-          </div>
-         </div>
-        </section>
-
-        <section class="gray price" id="modelos">
-            <div class="wrap center">
-                <h2>MODELOS DE CALIDAD</h2><div class="line"></div>
-                <p style="font-size:12px">Tres modelos, cada uno con sus características.</p>
-           <div class="cols3" style="margin-top:50px">
-           <div class="plan">
-                <header><span>Producto · 25010</span><strong>9</strong><small>características</small></header>
-                <ul>
-                    <li>Adecuación funcional</li>
-                    <li>Eficiencia del desempeño</li>
-                    <li>Compatibilidad</li>
-                    <li>Capacidad de interacción</li>
-                    <li>Fiabilidad</li><li>Seguridad</li>
-                    <li>Mantenibilidad</li><li>Flexibilidad</li>
-                    <li>Seguridad operacional</li>
-                </ul>
-            </div>
-
-           <div class="plan">
-                <header><span>Calidad en uso · 25019</span><strong>5</strong><small>características</small></header><div class="pop">MODELO DE USUARIO</div>
-                <ul>
-                    <li>Efectividad</li>
-                    <li>Eficiencia</li>
-                    <li>Satisfacción</li>
-                    <li>Ausencia de riesgo</li>
-                    <li>Cobertura del contexto</li>
-                </ul>
-            </div>
-
-            <div class="plan">
-                <header><span>Datos · 25012</span><strong>8</strong><small>características</small></header>
-                <ul>
-                    <li>Exactitud · Completitud</li>
-                    <li>Consistencia · Credibilidad</li>
-                    <li>Actualidad · Accesibilidad</li>
-                    <li>Trazabilidad</li>
-                    <li>Comprensibilidad</li>
-                </ul>
-            </div>
         </div>
-        </div></section>
+    </section>
 
-        <section class="test">
-            <div class="wrap center">
-                <h2>VENTAJAS, DESAFÍOS Y EJEMPLO</h2>
-                <div class="line"></div>
-                <div class="cols3">
-                <div>
-                    <div class="quote">
-                        <ul>
-                            <li>Mejora la calidad con criterios claros.</li>
-                            <li>Detecta errores a tiempo.</li>
-                            <li>Aumenta la confianza de los usuarios.</li>
-                        </ul>
-                    </div>
-                    <div class="who">
-                        <div class="av">+</div>
-                        <div>
-                            <b>Ventajas</b>
-                            <small>Qué aporta</small>
-                        </div>
-                    </div>
-                </div>
-                <div>
-                    <div class="quote">
-                        <ul>
-                            <li>Requiere tiempo y planificación.</li>
-                            <li>Puede generar costos adicionales.</li>
-                            <li>Necesita personal capacitado.</li>
-                        </ul>
-                    </div>
-                        <div class="who">
-                            <div class="av">!</div>
-                            <div><b>Desafíos</b><small>Qué considerar</small></div>
-                        </div>
-                    </div>
+    <section class="pestanas" id="normas">
+        <div class="contenedor pestanas-grid">
 
+            <div class="pestanas-botones">
+                <a href="#iso25000" class="pestana activa">ISO 25000</a>
+                <a href="#iso33000" class="pestana">ISO 33000</a>
+                <a href="#beneficios" class="pestana">Importancia</a>
+            </div>
+
+            <div class="pestanas-contenido">
+                <h2>¿Qué es la norma ISO/IEC 25000?</h2>
+
+                <p>
+                    Familia de normas internacionales, tambien llamada SQuaRE (System and Software Quality Requirements and Evaluation),
+                    que establece criterios para definir, medir y evaluar la calidad del software: funciones, rendimiento,
+                    seguridad, facilidad de uso y mantenimiento.
+                </p>
+
+                <a href="#iso25000" class="boton boton-naranja">
+                    Leer más
+                </a>
+            </div>
+
+            <div class="pestanas-imagen">
+                <img src="assets/images/image_right_u255.png">
+            </div>
+
+        </div>
+    </section>
+
+    <section class="seccion-sublista" id="iso25000">
+        <div class="contenedor sublista-grid">
+
+            <div class="sublista-imagen">
+                <img src="assets/images/image2.png">
+            </div>
+
+            <div class="sublista-texto">
+                <h2>Origen de la historia</h2>
+                <div class="linea-naranja"></div>
+
+                <p>
+                    Fue desarrollada por ISO y la IEC como evolución de ISO/IEC 9126 (modelos de calidad) 
+                    e ISO/IEC 14598 (evaluación). Su publicación comenzó en 2005 y sus documentos se actualizan con la tecnología.
+                </p>
+
+                <div class="sublista-item">
+                    <img src="assets/images/icon1.png">
                     <div>
-                    <div class="quote">Plataforma educativa: se revisan funciones (notas y matrículas), velocidad, compatibilidad con dispositivos, seguridad de datos, facilidad de uso y disponibilidad.</div><div class="who">
-                        <div class="av">E</div>
-                        <div><b>Ejemplo práctico</b><small>Plataforma estudiantil</small></div>
-                    </div>
+                        <h3>Calidad del producto</h3>
+                        <p>
+                            Permite analizar características como funcionalidad,
+                            rendimiento, seguridad, usabilidad y confiabilidad.
+                        </p>
                     </div>
                 </div>
-            </div>
-        </section>
-        
-        <div class="banner" id="proceso">
-            <div class="wrap">
-                <h2>CÓMO SE APLICA</h2>
-                <div class="steps">
-                    <span>1 Identificar necesidades</span>
-                    <span>2 Establecer requisitos</span>
-                    <span>3 Elegir características</span>
-                    <span>4 Medir</span>
-                    <span>5 Evaluar resultados</span>
-                    <span>6 Mejorar</span>
-                </div>
-                <a class="btn out" href="#contacto">Aplicar en mi proyecto</a>
-            </div>
-        </div>
 
-        <section id="contacto">
-            <div class="wrap center">
-                <h2>CONTÁCTANOS</h2><div class="line"></div>
-                <form class="form" onsubmit="return false">
-                    <input type="text" placeholder="Nombre" aria-label="Nombre">
-                    <textarea placeholder="Mensaje" aria-label="Mensaje"></textarea>
-                    <input type="email" placeholder="Correo" aria-label="Correo">
-                    <input type="text" placeholder="Asunto" aria-label="Asunto">
-                    <button class="btn" type="button">Enviar mensaje</button>
-                </form>
+                <div class="sublista-item">
+                    <img src="assets/images/icon1.png">
+                    <div>
+                        <h3>Evaluación del software</h3>
+                        <p>
+                            Proporciona criterios para medir si un producto
+                            cumple con los requisitos y necesidades de sus usuarios.
+                        </p>
+                    </div>
+                </div>
+
             </div>
-        </section>
-        
-        <footer>
-            <div>ISO · IEC · SQuaRE</div>© 2026 Normas ISO/IEC 25000 e ISO/IEC 33000</footer>
-        
-        <script>
-        document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
-        document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('on'));
-        document.querySelectorAll('.pane').forEach(x=>x.classList.remove('on'));
-        b.classList.add('on');document.querySelectorAll('.pane')[b.dataset.t].classList.add('on');
-        }));
-        </script>
-        </body>
-        </html>
-        </svg>
+
         </div>
-        </section>
-    </body>
+    </section>
+
+    <section class="seccion-estandar" id="iso33000">
+        <div class="contenedor estandar-grid">
+
+            <div class="estandar-texto">
+                <h2>Norma ISO 33000</h2>
+                <div class="linea-naranja"></div>
+
+                <p>
+                    La familia ISO/IEC 33000 reúne normas relacionadas
+                    con la evaluación de procesos. Su objetivo es determinar
+                    qué tan capaces son las organizaciones de realizar
+                    sus actividades de manera eficiente.
+                </p>
+
+                <p>
+                    Esta familia permite identificar fortalezas, detectar
+                    dificultades y establecer oportunidades de mejora
+                    en los procesos de desarrollo y mantenimiento del software.
+                </p>
+            </div>
+
+            <div class="estandar-imagen">
+                <img src="assets/images/image3.png">
+            </div>
+
+        </div>
+    </section>
+
+    <section class="beneficios" id="beneficios">
+        <div class="contenedor">
+
+            <div class="titulo-seccion">
+                <h2>¿POR QUÉ ES IMPORTANTE?</h2>
+                <div class="linea-naranja"></div>
+                <p>
+                    Aplicar estándares de calidad ayuda a conseguir
+                    mejores resultados en los proyectos de software.
+                </p>
+            </div>
+
+            <div class="beneficios-grid">
+
+                <article class="beneficio">
+                    <img src="assets/images/icon2.png">
+                    <h3>Mayor seguridad</h3>
+                    <p>
+                        Ayuda a identificar riesgos y mejorar la protección
+                        de la información y los datos de los usuarios.
+                    </p>
+                </article>
+
+                <article class="beneficio">
+                    <img src="assets/images/icon3.png">
+                    <h3>Mejor rendimiento</h3>
+                    <p>
+                        Permite evaluar el funcionamiento del software
+                        y aprovechar mejor sus recursos.
+                    </p>
+                </article>
+
+                <article class="beneficio">
+                    <img src="assets/images/icon4.png">
+                    <h3>Mejora continua</h3>
+                    <p>
+                        Facilita encontrar errores y oportunidades para
+                        mejorar los procesos de desarrollo.
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="aplicacion" id="precios">
+        <div class="contenedor">
+
+            <div class="titulo-seccion">
+                <h2>APLICACIÓN DE LAS NORMAS</h2>
+                <div class="linea-naranja"></div>
+                <p>
+                    Cada familia de normas cumple una función diferente
+                    dentro de la gestión de calidad del software.
+                </p>
+            </div>
+
+            <div class="aplicacion-grid">
+
+                <article class="tarjeta-norma">
+                    <h3>ISO 25000</h3>
+                    <div class="tarjeta-precio">
+                        <span>Producto</span>
+                        <strong>Software</strong>
+                    </div>
+                    <p>Se enfoca en:</p>
+                    <ul>
+                        <li>Calidad del producto</li>
+                        <li>Características del software</li>
+                        <li>Medición de calidad</li>
+                        <li>Requisitos de evaluación</li>
+                        <li>Satisfacción del usuario</li>
+                    </ul>
+                    <a href="#iso25000" class="boton boton-naranja">
+                        Ver norma
+                    </a>
+                </article>
+
+                <article class="tarjeta-norma tarjeta-destacada">
+                    <h3>ISO 33000</h3>
+                    <div class="tarjeta-precio">
+                        <span>Procesos</span>
+                        <strong>Organización</strong>
+                    </div>
+                    <p>Se enfoca en:</p>
+                    <ul>
+                        <li>Evaluación de procesos</li>
+                        <li>Capacidad de los procesos</li>
+                        <li>Niveles de madurez</li>
+                        <li>Identificación de mejoras</li>
+                        <li>Gestión de calidad</li>
+                    </ul>
+                    <a href="#iso33000" class="boton boton-naranja">
+                        Ver norma
+                    </a>
+                </article>
+
+                <article class="tarjeta-norma">
+                    <h3>Ambas normas</h3>
+                    <div class="tarjeta-precio">
+                        <span>Objetivo</span>
+                        <strong>Calidad</strong>
+                    </div>
+                    <p>Contribuyen a:</p>
+                    <ul>
+                        <li>Mejorar resultados</li>
+                        <li>Organizar actividades</li>
+                        <li>Detectar problemas</li>
+                        <li>Establecer criterios</li>
+                        <li>Fortalecer proyectos</li>
+                    </ul>
+                    <a href="#contacto" class="boton boton-naranja">
+                        Contactar
+                    </a>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="opiniones" id="opiniones">
+        <div class="contenedor">
+
+            <div class="titulo-seccion">
+                <h2>¿QUÉ APORTA LA CALIDAD?</h2>
+                <div class="linea-naranja"></div>
+                <p>
+                    La calidad del software beneficia tanto a los
+                    desarrolladores como a las organizaciones y usuarios.
+                </p>
+            </div>
+
+            <div class="opiniones-grid">
+
+                <article class="opinion">
+                    <div class="opinion-texto">
+                        <p>
+                            La evaluación de calidad permite conocer
+                            si un producto de software cumple con las
+                            características que necesitan sus usuarios.
+                        </p>
+                    </div>
+
+                    <div class="persona">
+                        <img src="assets/images/01.jpg">
+                        <div>
+                            <h3>Desarrolladores</h3>
+                            <p>Mejora del producto</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="opinion">
+                    <div class="opinion-texto">
+                        <p>
+                            Evaluar los procesos ayuda a identificar
+                            dificultades y establecer acciones que
+                            permitan trabajar de manera más organizada.
+                        </p>
+                    </div>
+
+                    <div class="persona">
+                        <img src="assets/images/02.jpg">
+                        <div>
+                            <h3>Organizaciones</h3>
+                            <p>Mejora de procesos</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="opinion">
+                    <div class="opinion-texto">
+                        <p>
+                            Un software de calidad ofrece mejores
+                            condiciones de uso, seguridad y confianza
+                            para las personas que lo utilizan.
+                        </p>
+                    </div>
+
+                    <div class="persona">
+                        <img src="assets/images/03.jpg">
+                        <div>
+                            <h3>Usuarios</h3>
+                            <p>Mejor experiencia</p>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contacto" id="contacto">
+        <div class="contenedor">
+
+            <div class="titulo-seccion">
+                <h2>CONTÁCTANOS</h2>
+                <div class="linea-naranja"></div>
+                <p>
+                    ¿Tienes preguntas sobre las normas ISO 25000 e ISO 33000?
+                    Envíanos tu mensaje.
+                </p>
+            </div>
+
+            <form class="contacto-formulario">
+
+                <div class="contacto-grid">
+
+                    <div class="contacto-datos">
+                        <input type="text" placeholder="Nombre" required>
+                        <input type="email" placeholder="Correo electrónico" required>
+                        <input type="text" placeholder="Asunto">
+                    </div>
+
+                    <div class="contacto-mensaje">
+                        <textarea placeholder="Escribe tu mensaje..." required></textarea>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="boton boton-naranja">
+                    Enviar mensaje
+                </button>
+
+            </form>
+
+        </div>
+    </section>
+
+    <footer>
+        <img src="assets/images/wSocials.png">
+    </footer>
+
+</body>
 </html>
